@@ -1,0 +1,184 @@
+body {
+    background: linear-gradient(135deg, #f2e8cf, #dcd1b8);
+    color: #bc4749;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+}
+
+.text-info {
+    color: #6a994e !important;
+}
+
+.navbar {
+    background: rgba(255,255,255,.9) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.navbar-brand {
+    transition: .3s;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: #6a994e !important;
+}
+
+.btn {
+    border-radius: 12px;
+    transition: all .3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn.btn-primary {
+    background-color: #6a994e !important;
+    border-color: #6a994e !important;
+}
+
+.btn.btn-primary:hover {
+    background-color: #386641 !important;
+    border-color: #386641 !important;
+}
+
+.btn.btn-outline-primary.btn-lg.px-4 {
+    color: #6a994e !important;
+    border-color: #6a994e !important;
+}
+
+.btn.btn-outline-primary.btn-lg.px-4:hover {
+    background-color: #6a994e !important;
+    color: white !important;
+}
+
+.display-5.fw-bold.text-primary {
+    color: #6a994e !important;
+}
+
+.badge.rounded-pill.text-bg-primary.mb-3 {
+    background-color: #6a994e !important;
+    border-color: #6a994e !important;
+}
+
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition: all .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0,0,0,.15);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.img-fluid {
+    transition: .4s;
+}
+
+.img-fluid:hover {
+    transform: scale(1.02);
+}
+
+#estatisticas h2 {
+    letter-spacing: -2px;
+}
+
+footer {
+    background: #386641 !important;
+}
+
+footer span {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: .5;
+    }
+}
+
+.theme-btn {
+    transition: .3s;
+}
+
+.theme-btn:hover {
+    transform: scale(1.1);
+}
+
+.dark-mode {
+    background: #000000;
+    color: #fafbf7;
+}
+
+.dark-mode .navbar {
+    background: #4c7b5a !important;
+}
+
+.dark-mode .card {
+    background-color: #4f7c58;
+    color: white;
+}
+
+.dark-mode .text-secondary {
+    color: #e5e5e5 !important;
+}
+
+.dark-mode footer {
+    background: #2c4d33 !important;
+}
+
+.dark-mode .navbar-brand {
+    color: #fafbf7 !important;
+}
+
+.dark-mode .text-info {
+    color: #bc4749 !important;
+}
+
+.timeline-container{
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.stepper{
+    max-width: 600px;
+}
+
+.stepper-item{
+    font-size: 1.3rem;
+    padding: 15px 0;
+}
+
+.stepper-item .fw-semibold{
+    font-size: 2rem;
+    color: #bc4749;
+    font-weight: bold;
+}
+
+.stepper-item small{
+    font-size: 1.1rem;
+    color: #666;
+}
+
+
+.stepper-item.align-items-start.active{
+    color: #6a994e ;
+}
